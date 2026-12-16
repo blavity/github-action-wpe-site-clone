@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: github-action-wpe-site-clone
+  description: "A GitHub Action to clone to WP Engine."
+  annotations:
+    github.com/project-slug: blavity/github-action-wpe-site-clone
+spec:
+  type: service
+  lifecycle: production
+  owner: engineering
